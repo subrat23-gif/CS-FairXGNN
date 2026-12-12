@@ -1,0 +1,41 @@
+{
+  "selected_model": "M0",
+  "decision": "no_certified_candidate",
+  "explanation": "abstain",
+  "reason": [
+    "val_parity_failed_or_missing"
+  ],
+  "candidate_failures": {
+    "M0": [
+      "val_parity_failed_or_missing"
+    ],
+    "M1": [
+      "val_parity_failed_or_missing"
+    ],
+    "M2": [
+      "val_parity_failed_or_missing"
+    ],
+    "M3": [
+      "utility_regression"
+    ],
+    "M4": [
+      "utility_regression"
+    ],
+    "M5": [
+      "utility_regression"
+    ]
+  },
+  "mask_reasons": [],
+  "reference_passed": false,
+  "thresholds": {
+    "max_dp": 0.05,
+    "max_eo": 0.05,
+    "max_auc_drop": 0.03,
+    "max_prediction_drift": 0.08,
+    "min_mask_std": 0.0001,
+    "min_auc": 0.5,
+    "min_val_fidelity_gain": 0.01
+  },
+  "dataset": "bail",
+  "seed": 2
+}

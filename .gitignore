@@ -1,0 +1,55 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets
+.env
+.env.*
+
+# Logs
+*.log
+logs/
+
+# Intermediate experiment results
+results/
+results_baselines/
+results_step4/
+results_v5/
+results_v51/
+
+# Datasets
+data/
+datasets/
+
+# Large model checkpoints
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.zip
+*.tar
+*.gz
+
+# Keep final results
+!results_v52/
